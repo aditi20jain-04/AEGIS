@@ -148,27 +148,19 @@ AEGIS/
 
 ## ◈ Installation & Execution
 
-### Prerequisites
+### Step 1 — Download the Project
 
-- Python 3
-- Required Python libraries
-- A compatible desktop environment
+Click **Code → Download ZIP** and extract the folder.
 
-### Step 1 — Clone the Repository
+### Step 2 — Install Dependencies
 
-```bash
-git clone https://github.com/aditi20jain-04/AEGIS.git
-```
-
-Alternatively, select **Code → Download ZIP** on GitHub and extract the downloaded folder.
-
-### Step 2 — Navigate to the Project Directory
+Open a terminal inside the extracted folder and run:
 
 ```bash
-cd AEGIS
+pip install -r requirements.txt
 ```
 
-### Step 3 — Launch the Application
+### Step 3 — Launch AEGIS
 
 ```bash
 python itcs.py
