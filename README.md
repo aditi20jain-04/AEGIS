@@ -16,7 +16,7 @@
 
 **Transforming cybersecurity risks into actionable intelligence.**
 
-<img src="screenshots/dashboard1.png" width="100%" alt="AEGIS Command Dashboard">
+<img src="aegis/dashboard1.png" width="100%" alt="AEGIS Command Dashboard">
 
 </div>
 
@@ -66,8 +66,8 @@ Inspired by modern cybersecurity command centers, AEGIS combines analytical func
 A unified operational environment designed to present cybersecurity information through visual analytics and structured data.
 
 <p align="center">
-  <img src="screenshots/dashboard2.png" width="49%" alt="Dashboard Analytics">
-  <img src="screenshots/dashboard3.png" width="49%" alt="Dashboard Statistics">
+  <img src="aegis/dashboard2.png" width="49%" alt="Dashboard Analytics">
+  <img src="aegis/dashboard3.png" width="49%" alt="Dashboard Statistics">
 </p>
 
 ---
@@ -77,23 +77,23 @@ A unified operational environment designed to present cybersecurity information 
 Dedicated operational panels designed to simplify cybersecurity assessment, analysis and risk management.
 
 <p align="center">
-  <img src="screenshots/panel1.png" width="49%" alt="Security Module 01">
-  <img src="screenshots/panel2.png" width="49%" alt="Security Module 02">
+  <img src="aegis/panel1.png" width="49%" alt="Security Module 01">
+  <img src="aegis/panel2.png" width="49%" alt="Security Module 02">
 </p>
 
 <p align="center">
-  <img src="screenshots/panel3.png" width="49%" alt="Security Module 03">
-  <img src="screenshots/panel4.png" width="49%" alt="Security Module 04">
+  <img src="aegis/panel3.png" width="49%" alt="Security Module 03">
+  <img src="aegis/panel4.png" width="49%" alt="Security Module 04">
 </p>
 
 <p align="center">
-  <img src="screenshots/panel5.png" width="49%" alt="Security Module 05">
-  <img src="screenshots/panel6.png" width="49%" alt="Security Module 06">
+  <img src="aegis/panel5.png" width="49%" alt="Security Module 05">
+  <img src="aegis/panel6.png" width="49%" alt="Security Module 06">
 </p>
 
 <p align="center">
-  <img src="screenshots/panel7.png" width="49%" alt="Security Module 07">
-  <img src="screenshots/panel8.png" width="49%" alt="Security Module 08">
+  <img src="aegis/panel7.png" width="49%" alt="Security Module 07">
+  <img src="aegis/panel8.png" width="49%" alt="Security Module 08">
 </p>
 
 ---
@@ -103,7 +103,7 @@ Dedicated operational panels designed to simplify cybersecurity assessment, anal
 A dedicated settings environment that allows users to personalize their application experience.
 
 <p align="center">
-  <img src="screenshots/setting1.png" width="38%" alt="Application Settings">
+  <img src="aegis/setting1.png" width="38%" alt="Application Settings">
 </p>
 
 ---
@@ -129,7 +129,7 @@ AEGIS/
 ├── README.md
 ├── .gitignore
 │
-└── screenshots/
+└── aegis/
     ├── dashboard1.png
     ├── dashboard2.png
     ├── dashboard3.png
