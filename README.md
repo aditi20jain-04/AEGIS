@@ -2,9 +2,9 @@
 
 # ⛨ A E G I S
 
-### Advanced Cybersecurity Risk Assessment & Management System
+### Advanced Exposure Governance & Intelligence System
 
-*Intelligence. Assessment. Resilience.*
+*Cybersecurity Risk Assessment & Management Platform*
 
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLITE-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
